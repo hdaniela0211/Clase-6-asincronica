@@ -1,0 +1,56 @@
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(83, 104, 107);
+}
+h1 {
+    margin: 0;
+}
+h1,h2,p {
+    color: rgb(192, 245, 247);
+    text-align: center;
+}
+.s1, .s2 {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 30px;
+    align-items: center;
+}
+.s1 {
+    background-color: rgb(32, 73, 83);
+}
+.s2 {
+    background-color: rgb(32, 83, 74);
+}
+.personaje {
+    width: 200px;
+}
+/*Tablet*/
+
+@media (min-width: 768px) and (max-width:1024px) { 
+   .s1, .s2 {
+     height: 50vh;
+   }
+}
+/*desktop*/
+@media (min-width: 1025px) {
+    .s1, .s2 {
+        height: 100vh;
+    }
+    .s1 {
+        flex-direction: row;
+    }
+    h1,h2,p {
+        text-align: start;
+    }
+    .main-text {
+        width: 50%;
+        margin-right: 20px;
+    }
+    .personaje {
+        width: 400px;
+    }
+}
+/*display: none; se usa para ocultar cosas*/
+
